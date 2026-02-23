@@ -1,0 +1,88 @@
+/* Custom Prism.js theme for Java — dark mode */
+code[class*="language-"],
+pre[class*="language-"] {
+  color: #e2e8f0;
+  background: none;
+  font-family: 'JetBrains Mono', 'Fira Code', 'Consolas', 'Monaco', monospace;
+  font-size: 0.875rem;
+  text-align: left;
+  white-space: pre;
+  word-spacing: normal;
+  word-break: normal;
+  word-wrap: normal;
+  line-height: 1.6;
+  tab-size: 4;
+  hyphens: none;
+}
+
+pre[class*="language-"] {
+  padding: 1rem 1.25rem;
+  margin: 0;
+  overflow: auto;
+  background: #0a0a0f;
+  border-radius: 0.5rem;
+  border: 1px solid #1e293b;
+}
+
+:not(pre) > code[class*="language-"] {
+  padding: 0.2em 0.4em;
+  border-radius: 0.25em;
+  background: #1e293b;
+}
+
+/* Keywords: class, public, static, void, if, else, for, while, etc. */
+.token.keyword {
+  color: #c084fc;
+  font-weight: 500;
+}
+
+/* Types: int, double, boolean, String, etc. */
+.token.class-name {
+  color: #67e8f9;
+}
+
+/* Functions/methods */
+.token.function {
+  color: #60a5fa;
+}
+
+/* Strings */
+.token.string {
+  color: #86efac;
+}
+
+/* Numbers */
+.token.number {
+  color: #fbbf24;
+}
+
+/* Comments */
+.token.comment {
+  color: #64748b;
+  font-style: italic;
+}
+
+/* Operators */
+.token.operator {
+  color: #f472b6;
+}
+
+/* Punctuation: braces, parens, semicolons */
+.token.punctuation {
+  color: #94a3b8;
+}
+
+/* Boolean values */
+.token.boolean {
+  color: #fbbf24;
+}
+
+/* Annotations */
+.token.annotation {
+  color: #fbbf24;
+}
+
+/* Modifiers: public, private, protected, static, final */
+.token.keyword.control-flow {
+  color: #f472b6;
+}
